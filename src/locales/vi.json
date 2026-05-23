@@ -1,0 +1,83 @@
+{
+  "dashboard": {
+    "menu": {
+      "chat": "Chat AI",
+      "image": "Tạo Hình Ảnh",
+      "social": "Quản lý MXH",
+      "music": "Giải Trí",
+      "code": "Dev Tools",
+      "automation": "Tự động hóa"
+    },
+    "settings": "Cài đặt",
+    "logout": "Đăng xuất",
+    "modal": {
+      "title": "Cài đặt hệ thống",
+      "desc": "Cấu hình ngôn ngữ và token kết nối",
+      "language": "Ngôn ngữ",
+      "apiKey": "Token hệ thống Gemini",
+      "cancel": "Hủy",
+      "save": "Lưu thay đổi",
+      "saved": "Đã lưu cài đặt"
+    }
+  },
+  "login": {
+    "welcome": "Chào mừng trở lại",
+    "desc": "Đăng nhập bằng tài khoản Google của bạn",
+    "continue_with_google": "Tiếp tục với Google",
+    "connecting": "Đang kết nối...",
+    "error": "Đăng nhập thất bại. Vui lòng thử lại."
+  },
+  "chat": {
+    "title": "Trợ lý ảo VOV AI",
+    "desc": "Hỏi đáp - Sáng tạo nội dung - Tổng hợp thông tin",
+    "placeholder": "Nhập tin nhắn của bạn...",
+    "send": "Gửi",
+    "listening": "Đang nghe...",
+    "copied": "Đã sao chép tin nhắn!",
+    "assistant": "Trợ lý",
+    "you": "Bạn",
+    "clear_chat": "Xóa lịch sử chat",
+    "system_prompt": "System Prompt"
+  },
+  "image": {
+    "title": "Sáng tạo hình ảnh AI",
+    "desc": "Tạo nội dung trực quan nhanh chóng với AI",
+    "prompt_placeholder": "Mô tả hình ảnh bạn muốn tạo (Vd: Một chú mèo đang code...)",
+    "generate": "Tạo hình ảnh",
+    "generating": "Đang tạo...",
+    "download": "Tải ảnh xuống",
+    "select_style": "Phong cách",
+    "select_size": "Kích thước"
+  },
+  "social": {
+    "title": "Quản Lý Đăng Bài",
+    "desc": "Tự động tạo & đăng bài viết AI lên nhiều nền tảng",
+    "api_config": "Cấu hình API",
+    "config": "Cấu hình API",
+    "topic": "Chủ đề / Yêu cầu bài đăng",
+    "add_image": "Thêm ảnh đính kèm",
+    "preview_and_post": "Xem trước và Đăng bài",
+    "not_connected": "Chưa kết nối",
+    "connected": "Đã kết nối",
+    "step1": "1. Trợ lý AI sáng tạo (Tùy chọn)",
+    "prompt_placeholder": "Ví dụ: Viết một bài đăng giới thiệu khóa học...",
+    "post_placeholder": "Soạn nội dung bài đăng ở đây, hoặc để AI tự động tạo phần 1...",
+    "include_image": "Kèm theo ảnh",
+    "generate": "Sinh Bài Viết",
+    "gen_content": "Tạo nội dung",
+    "generating": "Đang tạo...",
+    "step2": "2. Xem trước và Đăng bài",
+    "publish": "Đăng lên các nền tảng đã chọn",
+    "publish_to": "Đăng lên các nền tảng đã chọn",
+    "publishing": "Đang xuất bản...",
+    "settings_title": "Cài đặt kết nối MXH",
+    "settings_desc": "Cấu hình kết nối Facebook, Telegram và Make",
+    "save": "Lưu cấu hình"
+  },
+  "music": {
+    "title": "Giải Trí & Âm Nhạc AI",
+    "desc": "Tìm nhạc bằng giọng nói hoặc văn bản",
+    "placeholder": "Nói hoặc nhập bài hát: \"Mở Sơn Tùng\", \"Nhạc Lofi\"...",
+    "channels": "Kênh nổi bật"
+  }
+}

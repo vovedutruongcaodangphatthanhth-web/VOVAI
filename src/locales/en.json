@@ -1,0 +1,83 @@
+{
+  "dashboard": {
+    "menu": {
+      "chat": "Chat AI",
+      "image": "Image Gen",
+      "social": "Manage Socials",
+      "music": "Entertainment",
+      "code": "Dev Tools",
+      "automation": "Automation"
+    },
+    "settings": "Settings",
+    "logout": "Logout",
+    "modal": {
+      "title": "System Settings",
+      "desc": "Configure language and connection tokens",
+      "language": "Language",
+      "apiKey": "Gemini System API Key",
+      "cancel": "Cancel",
+      "save": "Save Changes",
+      "saved": "Settings saved"
+    }
+  },
+  "login": {
+    "welcome": "Welcome back",
+    "desc": "Sign in with your Google account",
+    "continue_with_google": "Continue with Google",
+    "connecting": "Connecting...",
+    "error": "Login failed. Please try again."
+  },
+  "chat": {
+    "title": "VOV AI Assistant",
+    "desc": "Ask me anything - Create content - Synthesize information",
+    "placeholder": "Type your message here...",
+    "send": "Send",
+    "listening": "Listening...",
+    "copied": "Copied message to clipboard!",
+    "assistant": "Assistant",
+    "you": "You",
+    "clear_chat": "Clear chat history",
+    "system_prompt": "System Prompt"
+  },
+  "image": {
+    "title": "AI Image Generation",
+    "desc": "Create fast visual content with AI",
+    "prompt_placeholder": "Describe the image you want to generate (e.g., A robot exploring Mars...)",
+    "generate": "Generate",
+    "generating": "Generating...",
+    "download": "Download Image",
+    "select_style": "Style",
+    "select_size": "Size"
+  },
+  "social": {
+    "title": "Social Media Manager",
+    "desc": "Auto generate & publish AI posts across platforms",
+    "api_config": "API Config",
+    "config": "API Config",
+    "topic": "Topic / Post Requirement",
+    "add_image": "Add attached image",
+    "preview_and_post": "Preview and Publish",
+    "not_connected": "Not connected",
+    "connected": "Connected",
+    "step1": "1. AI Content Assistant (Optional)",
+    "prompt_placeholder": "E.g., Write a post introducing a new product...",
+    "post_placeholder": "Write your post content here, or let AI generate from step 1...",
+    "include_image": "Include Image",
+    "generate": "Generate Post",
+    "gen_content": "Generate Content",
+    "generating": "Generating...",
+    "step2": "2. Preview and Publish",
+    "publish": "Publish to selected platforms",
+    "publish_to": "Publish to selected platforms",
+    "publishing": "Publishing...",
+    "settings_title": "Social Connecting Settings",
+    "settings_desc": "Configure connection to Facebook, Telegram and Make",
+    "save": "Save Setup"
+  },
+  "music": {
+    "title": "Entertainment & AI Music",
+    "desc": "Find music by voice or text",
+    "placeholder": "Speak or type a song: \"Play Son Tung\", \"Lofi Music\"...",
+    "channels": "Featured Channels"
+  }
+}

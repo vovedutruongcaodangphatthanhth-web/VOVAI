@@ -1,0 +1,8 @@
+{
+  "name": "VOV AI",
+  "description": "Nền tảng AI Agent đa năng với giao diện tương lai, hỗ trợ tạo nội dung, hình ảnh, viết code và tự động hóa công việc.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
